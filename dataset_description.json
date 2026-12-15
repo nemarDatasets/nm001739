@@ -1,0 +1,22 @@
+{
+  "Name": "Raw EEG data of Schoknecht and Vasishth (2026)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Schoknecht, Pia",
+    "Vasishth, Shravan"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.23192855",
+      "URL": "https://zenodo.org/records/23192855"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.18746363",
+    "https://zenodo.org/records/23192855"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
