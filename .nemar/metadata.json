@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Schoknecht, Pia": {
+      "orcid": "0000-0003-0304-6787",
+      "affiliations": [
+        {
+          "name": "University of Potsdam",
+          "identifier": "https://ror.org/03bnmw459",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Vasishth, Shravan": {
+      "orcid": "0000-0003-2027-1994",
+      "affiliations": [
+        {
+          "name": "University of Potsdam",
+          "identifier": "https://ror.org/03bnmw459",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23192855",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.5281/zenodo.18746363",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001739",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001739",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Raw EEG data of Schoknecht and Vasishth (2026)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "22.89 GB (197 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Raw BIDS-formatted EEG recordings from 98 participants performing a question-based experiment, reported by Schoknecht and Vasishth (2026). The data were recorded with a Brain Products system at 500 Hz, total about 110 hours, and converted from the original Zenodo release without altering signal values. A companion dataset covers the judgment-task experiment.",
+  "methods_description": "EEG was recorded with Brain Products amplifiers in BrainVision format at 500 Hz sampling rate. The upstream recordings were converted to BIDS with unchanged signal values. Markers are listed in events.tsv, and identifying fields in the header and marker files were removed.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "question processing"
+    },
+    {
+      "term": "language comprehension"
+    },
+    {
+      "term": "BrainVision"
+    }
+  ],
+  "source_hash": "b496f9feae486ad8b0a0768a3a4a332a44c06fce2754d5698f6126d13f75725e"
+}
