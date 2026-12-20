@@ -5,7 +5,7 @@
 BIDS (raw) EEG dataset: Raw EEG data of Schoknecht and Vasishth (2026). This deposit contains 98 participant(s); 98 EEG recording(s); task(s): questions. Source record: https://zenodo.org/records/23192855.
 This repository contains the EEG data of the experiment using questions. The data of the experiment using judgments is available under https://zenodo.org/records/17178030.
 
-This BIDS dataset contains 98 recordings (98 BrainVision) from 98 subject labels, 110.1 h of data in total (measured from the file headers).
+This BIDS dataset contains 98 participants, 98 BrainVision EEG recordings using task `questions`, and approximately 110.1 h of data in total (measured from the file headers). It is a single-session flat layout with 0 session directories. Every recording has 31 EEG channels and a 500 Hz (500.0 Hz) sampling rate.
 
 
 ## Citation and contact
@@ -15,6 +15,12 @@ Schoknecht, Pia, Vasishth, Shravan. "Raw EEG data of Schoknecht and Vasishth (20
 ## Source
 Upstream record: Raw EEG data of Schoknecht and Vasishth (2026), https://doi.org/10.5281/zenodo.23192855 (CC-BY-4.0), retrieved 2026-12-15.
 Associated publication: https://doi.org/10.5281/zenodo.18746363
+
+## Ethics and licence
+
+The experiment was approved by the Institutional Review Board of the University of Potsdam (project number 08/2021). Participants gave written informed consent. See Schoknecht & Vasishth (2026), https://doi.org/10.31234/osf.io/3b27u_v1, and Schoknecht et al. (2025), https://doi.org/10.31219/osf.io/y8jf6_v3.
+
+The dataset is distributed under the `CC-BY-4.0` licence.
 
 ## What was converted
 - Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
@@ -30,13 +36,29 @@ Files of the upstream record that are not recordings are not part of this deposi
 
 ## Conversion
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. All 98 sidecars report 31 EEG channels and a sampling frequency of 500.0 Hz.
 
-## Licence and ethics status (2026-12-15)
+## Directory layout
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+Top-level data and metadata files are:
+
+```text
+LICENSE
+dataset_description.json
+participants.tsv
+participants.json
+CHANGES
+README
+sub-0001/ ... sub-0005/
+sub-006/
+sub-0007/ ... sub-0072/
+sub-0074/ ... sub-0100/
+```
+
+There are 98 subject folders total. `sub-006` is exactly named `sub-006` on disk, and `sub-0073` is absent; no directories or annex symlinks are renamed by this deposit. Each subject folder contains `eeg/*_task-questions_eeg.vhdr`, `eeg/*_task-questions_eeg.vmrk`, `eeg/*_task-questions_eeg.eeg`, `eeg/*_task-questions_eeg.json`, `eeg/*_task-questions_channels.tsv`, `eeg/*_task-questions_events.tsv`, and `eeg/*_task-questions_events.json`. There are no `code/`, `sourcedata/`, or `derivatives/` directories.
+
+Repository configuration at the top level also includes `.bidsignore`, `.gitignore`, `.nemar/`, and `.github/`; these are not dataset payload directories.
 
 ## At a glance
 
-- 98 participant(s); 98 EEG recording(s); task(s): questions; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+- 98 participants; 0 sessions; 98 BrainVision EEG recordings; task: questions; 31 EEG channels per recording; sampling rate: 500 Hz (500.0 Hz); approximately 110.1 h total; device (sidecar): Brain Products.

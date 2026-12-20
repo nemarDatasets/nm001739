@@ -1,4 +1,9 @@
-1.0.1 2026-12-15
+1.0.2	2026-12-20
+  - recorded the verified University of Potsdam IRB approval (project 08/2021) and written informed consent in dataset metadata and README, with the associated PsyArXiv and OSF references.
+  - documented the 98-subject on-disk layout, including the literal `sub-006` folder and absent `sub-0073`, and verified participant, recording, channel, and sampling-rate parity.
+  - updated the official CC-BY-4.0 licence and bumped the dataset version to 1.0.2.
+
+1.0.1	2026-12-15
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -7,5 +12,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-15
+1.0.0	2026-12-15
   - NEMAR BIDS conversion of Raw EEG data of Schoknecht and Vasishth (2026) (DOI 10.5281/zenodo.23192855): recordings converted without altering the signals.

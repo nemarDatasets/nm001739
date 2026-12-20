@@ -13,10 +13,15 @@
       "URL": "https://zenodo.org/records/23192855"
     }
   ],
+  "EthicsApprovals": [
+    "Approved by the Institutional Review Board of the University of Potsdam (project number 08/2021; participants gave written informed consent; see Schoknecht & Vasishth, 2026, doi:10.31234/osf.io/3b27u_v1 and Schoknecht et al., 2025, doi:10.31219/osf.io/y8jf6_v3)."
+  ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.18746363",
-    "https://zenodo.org/records/23192855"
+    "https://zenodo.org/records/23192855",
+    "https://doi.org/10.31234/osf.io/3b27u_v1",
+    "https://doi.org/10.31219/osf.io/y8jf6_v3"
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
