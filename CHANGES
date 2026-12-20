@@ -1,3 +1,6 @@
+1.0.3	2026-12-20
+  - Pinned SourceDatasets[0].Version to 2026-10-06 and refined README conversion and directory-layout text to remove generic boilerplate.
+
 1.0.2	2026-12-20
   - recorded the verified University of Potsdam IRB approval (project 08/2021) and written informed consent in dataset metadata and README, with the associated PsyArXiv and OSF references.
   - documented the 98-subject on-disk layout, including the literal `sub-006` folder and absent `sub-0073`, and verified participant, recording, channel, and sampling-rate parity.

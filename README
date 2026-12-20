@@ -23,7 +23,7 @@ The experiment was approved by the Institutional Review Board of the University 
 The dataset is distributed under the `CC-BY-4.0` licence.
 
 ## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
+- Every BrainVision EEG recording found in the upstream Zenodo release is converted one-to-one into a BIDS recording. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
 - BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
 - The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 98 subject labels result.
 
@@ -55,7 +55,7 @@ sub-0007/ ... sub-0072/
 sub-0074/ ... sub-0100/
 ```
 
-There are 98 subject folders total. `sub-006` is exactly named `sub-006` on disk, and `sub-0073` is absent; no directories or annex symlinks are renamed by this deposit. Each subject folder contains `eeg/*_task-questions_eeg.vhdr`, `eeg/*_task-questions_eeg.vmrk`, `eeg/*_task-questions_eeg.eeg`, `eeg/*_task-questions_eeg.json`, `eeg/*_task-questions_channels.tsv`, `eeg/*_task-questions_events.tsv`, and `eeg/*_task-questions_events.json`. There are no `code/`, `sourcedata/`, or `derivatives/` directories.
+There are 98 subject folders total. `sub-006` is exactly named `sub-006` on disk, and `sub-0073` is absent; no directories or annex symlinks are renamed by this deposit. Each subject folder contains `eeg/*_task-questions_eeg.vhdr`, `eeg/*_task-questions_eeg.vmrk`, `eeg/*_task-questions_eeg.eeg`, `eeg/*_task-questions_eeg.json`, `eeg/*_task-questions_channels.tsv`, `eeg/*_task-questions_events.tsv`, and `eeg/*_task-questions_events.json`. This deposit includes only the root metadata files, participant tables, and the 98 `sub-*/eeg/` directories.
 
 Repository configuration at the top level also includes `.bidsignore`, `.gitignore`, `.nemar/`, and `.github/`; these are not dataset payload directories.
 
