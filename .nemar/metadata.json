@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw EEG data of Schoknecht and Vasishth (2026)",
-  "description": "Raw EEG recordings from 98 participants performing a German sentence-processing experiment with comprehension questions, collected to study local coherence effects. Data were recorded with 31 EEG channels at 500 Hz using a Brain Products system and are provided in BIDS format as BrainVision files with events. This is a signal-identical BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded from 31 channels at 500 Hz with a Brain Products amplifier during the questions task, with one BrainVision recording per participant (about 110 hours in total). Participants gave written informed consent, and the study was approved by the University of Potsdam Institutional Review Board.",
+  "description": "Raw EEG recordings from 98 participants performing a German sentence-processing experiment with comprehension questions, collected to study local coherence effects. Data were recorded with a Brain Products system (31 EEG channels, 500 Hz, about 110 hours in total) and converted to BIDS in a signal-identical form from the original Zenodo release. A companion experiment using judgments is deposited separately.",
+  "methods_description": "BrainVision EEG recorded at 500 Hz with 31 channels using Brain Products amplifiers, one recording per participant in the questions task. The original BrainVision files were preserved. The recording date in the marker files and the free-text comment block in the headers were anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -45,7 +45,7 @@
       "term": "German"
     },
     {
-      "term": "psycholinguistics"
+      "term": "language comprehension"
     }
   ],
   "related_identifiers": [
@@ -72,7 +72,7 @@
     {
       "identifier": "10.31234/osf.io/3b27u_v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.31219/osf.io/y8jf6_v3",
@@ -96,5 +96,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "70bcb603032108bcc7a8481460d0354813ea2ceffad5af29cc9d122fb709134b"
+  "source_hash": "6d50a7d6dce9981713caf274c0cf9dcd6303e4f52b29ad008d894ac6c12d7906"
 }
