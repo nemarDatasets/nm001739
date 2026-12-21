@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw EEG data of Schoknecht and Vasishth (2026)",
-  "description": "Raw EEG recordings from 98 participants performing a German sentence-processing experiment with comprehension questions, collected to study local coherence effects. Data were recorded with a Brain Products system (31 EEG channels, 500 Hz, about 110 hours in total) and converted to BIDS in a signal-identical form from the original Zenodo release. A companion experiment using judgments is deposited separately.",
-  "methods_description": "BrainVision EEG recorded at 500 Hz with 31 channels using Brain Products amplifiers, one recording per participant in the questions task. The original BrainVision files were preserved. The recording date in the marker files and the free-text comment block in the headers were anonymised.",
+  "description": "Raw EEG recordings from 98 participants performing a German sentence-reading experiment in which comprehension questions were used as the task, studying local coherence effects. Data were recorded with a Brain Products system (31 EEG channels, 500 Hz) and are provided as a BIDS conversion of the original Zenodo release. A companion dataset covers the judgment-task version of the experiment.",
+  "methods_description": "EEG was recorded with a Brain Products amplifier using 31 EEG channels at a 500 Hz sampling rate and stored in BrainVision format. Participants gave written informed consent, and the study was approved by the University of Potsdam Institutional Review Board. Recordings were converted one-to-one to BIDS without altering signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,13 +39,13 @@
       "term": "local coherence"
     },
     {
-      "term": "sentence processing"
+      "term": "sentence comprehension"
     },
     {
       "term": "German"
     },
     {
-      "term": "language comprehension"
+      "term": "psycholinguistics"
     }
   ],
   "related_identifiers": [
@@ -72,7 +72,7 @@
     {
       "identifier": "10.31234/osf.io/3b27u_v1",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.31219/osf.io/y8jf6_v3",
@@ -96,5 +96,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6d50a7d6dce9981713caf274c0cf9dcd6303e4f52b29ad008d894ac6c12d7906"
+  "source_hash": "bf1e7317b4ab30c8f2ec01c10797eaa5a7f4c0a6d1ae0fd9d25208e6c4b25c59"
 }
