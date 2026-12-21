@@ -1,3 +1,6 @@
+1.0.4	2026-12-21
+  - Normalized event value column across all 98 *_events.tsv files to the integer BrainVision Stimulus/S trigger code so every value maps 1-to-1 to a single trial_type.
+
 1.0.3	2026-12-20
   - Pinned SourceDatasets[0].Version to 2026-10-06 and refined README conversion and directory-layout text to remove generic boilerplate.
 

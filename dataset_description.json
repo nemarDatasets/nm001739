@@ -23,6 +23,6 @@
     "https://doi.org/10.31234/osf.io/3b27u_v1",
     "https://doi.org/10.31219/osf.io/y8jf6_v3"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
