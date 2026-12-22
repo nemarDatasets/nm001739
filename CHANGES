@@ -1,3 +1,6 @@
+1.0.5	2026-12-22
+  - Updated README Directory layout to include per-subject *_scans.tsv (acq_time=n/a), exact total duration (110.1060 h / 396,381.5440 s), 25 scalp + 6 EOG channel breakdown (EEGChannelCount=31), 159 unique 1-to-1 event codes, and Zenodo concept DOI distinction; bumped Version to 1.0.5.
+
 1.0.4	2026-12-21
   - Normalized event value column across all 98 *_events.tsv files to the integer BrainVision Stimulus/S trigger code so every value maps 1-to-1 to a single trial_type.
 
