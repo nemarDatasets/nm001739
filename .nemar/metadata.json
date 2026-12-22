@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw EEG data of Schoknecht and Vasishth (2026)",
-  "description": "Raw EEG recordings from 98 participants in a German sentence-comprehension experiment on local coherence effects, in which participants answered comprehension questions. Data are provided in BIDS format as continuous BrainVision recordings (31 channels, 500 Hz) with event markers. This is a signal-identical BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with a Brain Products amplifier at 500 Hz from 25 scalp electrodes plus 6 EOG channels (31 channels in total). The task was a comprehension-question version of the experiment. Participants gave written informed consent, and the study was approved by the University of Potsdam IRB.",
+  "description": "Raw EEG recordings from 98 participants in a German sentence comprehension experiment on local coherence effects, in which participants answered comprehension questions. Data were recorded with a Brain Products amplifier (31 channels: 25 scalp EEG electrodes plus 6 EOG channels, 500 Hz) and are provided in BIDS format as a signal-identical conversion of the Zenodo release. A companion experiment using acceptability judgments is released separately.",
+  "methods_description": "Continuous BrainVision EEG was recorded at 500 Hz from 25 scalp electrodes plus 6 EOG channels using a Brain Products amplifier. Stimulus trigger codes are exported to events.tsv files. Participants gave written informed consent under University of Potsdam IRB approval.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -72,12 +72,12 @@
     {
       "identifier": "10.31234/osf.io/3b27u_v1",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.31219/osf.io/y8jf6_v3",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -91,10 +91,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5f8cdcc21dd065a85ec892f10b14cc92e362ad1e6f59ce5492f3cdc373f7a2f2"
+  "source_hash": "e84aabdc9311070c55e1466300f44e7920f91daff4921a2a22cadd62c1292b1d"
 }
