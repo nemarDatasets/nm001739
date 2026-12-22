@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw EEG data of Schoknecht and Vasishth (2026)",
-  "description": "Raw EEG recordings from 98 participants performing a German sentence-reading experiment in which comprehension questions were used as the task, studying local coherence effects. Data were recorded with a Brain Products system (31 EEG channels, 500 Hz) and are provided as a BIDS conversion of the original Zenodo release. A companion dataset covers the judgment-task version of the experiment.",
-  "methods_description": "EEG was recorded with a Brain Products amplifier using 31 EEG channels at a 500 Hz sampling rate and stored in BrainVision format. Participants gave written informed consent, and the study was approved by the University of Potsdam Institutional Review Board. Recordings were converted one-to-one to BIDS without altering signal values.",
+  "description": "Raw EEG recordings from 98 participants in a German sentence-comprehension experiment on local coherence effects, in which participants answered comprehension questions. Data are provided in BIDS format as continuous BrainVision recordings (31 channels, 500 Hz) with event markers. This is a signal-identical BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a Brain Products amplifier at 500 Hz from 25 scalp electrodes plus 6 EOG channels (31 channels in total). The task was a comprehension-question version of the experiment. Participants gave written informed consent, and the study was approved by the University of Potsdam IRB.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -72,7 +72,7 @@
     {
       "identifier": "10.31234/osf.io/3b27u_v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.31219/osf.io/y8jf6_v3",
@@ -96,5 +96,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bf1e7317b4ab30c8f2ec01c10797eaa5a7f4c0a6d1ae0fd9d25208e6c4b25c59"
+  "source_hash": "5f8cdcc21dd065a85ec892f10b14cc92e362ad1e6f59ce5492f3cdc373f7a2f2"
 }
